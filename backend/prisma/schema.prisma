@@ -1,0 +1,41 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int           @id @default(autoincrement())
+  email        String        @unique
+  passwordHash String
+  createdAt    DateTime      @default(now())
+  consumptions Consumption[]
+}
+
+model EnergyType {
+  id           Int           @id @default(autoincrement())
+  name         String        @unique
+  consumptions Consumption[]
+}
+
+model Consumption {
+  id           Int        @id @default(autoincrement())
+  dateTime     DateTime
+  quantity     Float
+  unit         String
+  cost         Float?
+  note         String?
+  createdAt    DateTime   @default(now())
+
+  userId       Int
+  user         User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  energyTypeId Int
+  energyType   EnergyType @relation(fields: [energyTypeId], references: [id])
+
+  @@index([userId, dateTime])
+  @@index([energyTypeId])
+}

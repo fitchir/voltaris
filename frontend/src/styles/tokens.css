@@ -1,0 +1,26 @@
+:root {
+  /* Couleurs */
+  --primary: #2E7D32;
+  --secondary: #1976D2;
+  --danger: #D32F2F;
+  --bg: #F5F5F5;
+  --text: #333333;
+  --muted: #6B7280;
+  --border: #E0E0E0;
+
+  --card: #FFFFFF;
+  --surface2: #FAFAFA;
+
+  /* Typo */
+  --font-title: "Inter", system-ui, sans-serif;
+  --font-body: "Roboto", system-ui, sans-serif;
+
+  /* Radius */
+  --r-sm: 10px;
+  --r-md: 12px;
+  --r-lg: 16px;
+
+  /* Ombre */
+  --shadow: 0 10px 26px rgba(0,0,0,.04);
+}
+

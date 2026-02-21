@@ -1,0 +1,100 @@
+/* ===========================
+   NAVBAR — Voltaris (clair)
+   =========================== */
+
+/* Structure générale */
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Partie gauche */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+/* Logo */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Liens */
+.navbar a {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.navbar a:hover {
+  background: rgba(25, 118, 210, 0.07); /* léger bleu */
+  color: var(--secondary);
+}
+
+/* Partie droite */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Bouton déconnexion */
+.btn-outline {
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--font-title);
+  font-weight: 800;
+  cursor: pointer;
+  background: transparent;
+  border: 1.5px solid var(--primary);
+  color: var(--primary);
+  transition: .2s;
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .navbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .navbar-left {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .navbar a {
+    font-size: 14px;
+  }
+}

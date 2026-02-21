@@ -1,0 +1,165 @@
+/* ----------------------------------------------------------
+   PAGE COMPARE – Voltaris (clair)
+-----------------------------------------------------------*/
+
+.compare-root {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.compare-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow);
+  padding: 26px 26px 24px;
+  width: 100%;
+  max-width: 780px;
+}
+
+.compare-title {
+  font-family: var(--font-title);
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+
+.compare-subtitle {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* Formulaire */
+.compare-form {
+  display: grid;
+  gap: 18px;
+}
+
+.compare-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.compare-form label {
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: .5px;
+  color: var(--muted);
+}
+
+.compare-form input,
+.compare-form select {
+  background: var(--surface2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-sm);
+  height: 44px;
+  padding: 0 12px;
+  outline: none;
+  font-size: 14px;
+}
+
+.compare-form input:focus,
+.compare-form select:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(25,118,210,.12);
+}
+
+/* Périodes A/B */
+.period-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 640px) {
+  .period-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.period-card {
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 14px 14px 12px;
+  background: #fafafa;
+}
+
+.period-card h3 {
+  font-family: var(--font-title);
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+/* Bouton comparer */
+.compare-btn {
+  margin-top: 4px;
+  align-self: flex-start;
+  padding-inline: 26px;
+}
+
+/* Message d'erreur */
+.compare-error {
+  margin-top: 6px;
+  color: #D32F2F;
+  font-weight: 600;
+}
+
+/* Résultats */
+.compare-result {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-radius: var(--r-md);
+  background: #f9fafb;
+  border: 1px solid var(--border);
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 14px;
+}
+
+.result-row + .result-row {
+  border-top: 1px solid #e5e7eb;
+}
+
+.result-row.highlight {
+  font-weight: 700;
+}
+
+.result-row.highlight.variation-up {
+  color: #2E7D32;
+}
+
+.result-row.highlight.variation-down {
+  color: #D32F2F;
+}
+
+.result-row.highlight.variation-neutral {
+  color: var(--secondary);
+}
+
+.result-value {
+  font-weight: 700;
+}
+
+/* Graphique */
+.compare-chart {
+  margin-top: 20px;
+  height: 260px;
+}
+
+.chart-empty {
+  color: var(--muted);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}

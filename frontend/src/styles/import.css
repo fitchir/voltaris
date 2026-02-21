@@ -1,0 +1,86 @@
+@import "./tokens.css";
+
+.import-root {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.import-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow);
+  padding: 30px;
+  width: 700px;
+}
+
+.import-title {
+  font-family: var(--font-title);
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.import-sub {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.import-form {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group input[type="file"] {
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 6px;
+  background: var(--surface2);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  height: 42px;
+  border-radius: var(--r-sm);
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  filter: brightness(.95);
+}
+
+.import-error {
+  margin-top: 10px;
+  color: var(--error);
+  font-weight: 700;
+}
+
+.result-card {
+  margin-top: 18px;
+  background: #f9fafb;
+  border-radius: var(--r-sm);
+  padding: 15px;
+}
+
+.import-errors-title {
+  margin-top: 10px;
+  font-weight: 800;
+}
+
+.import-error-list {
+  margin-top: 8px;
+  padding-left: 20px;
+}

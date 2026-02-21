@@ -1,0 +1,4 @@
+date,type,quantite,unite,cout,note
+2026-02-02T08:00:00,ELECTRICITE,8.2,kWh,2.10,Relevé matin
+2026-02-03T19:30:00,GAZ,5.2,m3,4.90,Chauffage soir
+2026-02-04T12:15:00,EAU,0.35,m3,0.80,Douche
